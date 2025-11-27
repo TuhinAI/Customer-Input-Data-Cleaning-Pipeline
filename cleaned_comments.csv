@@ -1,0 +1,11 @@
+Comment,WordCount_Before,Cleaned_Comment,WordCount_After,Cleaning_Flag
+"""I LOOOVE this product!!!""",4,loove product,2,Success
+"""Bad service :(""",3,bad service,2,Success
+"""I didn’t like the food.""",5,did not like food,4,Success
+"""Soooon we will meeet!!!""",4,soon meet,2,Success
+"""Amazingggg experience 😍😍""",3,amazingg experience,2,Success
+"""Worst <b>quality</b> ever!!""",3,worst quality ever,3,Success
+"""Can’t wait to try again!!""",5,cannot wait try,3,Success
+"""Thisssss is soooo baaad""",4,thiss soo baad,3,Success
+"""Okayishhh product, not gr8""",4,okayishh product not gr,4,Success
+"""Good & fast delivery!!!""",4,good fast delivery,3,Success
